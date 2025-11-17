@@ -1,0 +1,14 @@
+{
+  "name": "rolldown-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal reproduction case for Rolldown runtime helpers issue",
+  "scripts": {
+    "build": "rm -rf build && rolldown --config rolldown.config.mjs",
+    "test": "node test-runtime.cjs",
+    "test:bug": "node test-broken.cjs"
+  },
+  "devDependencies": {
+    "rolldown": "https://pkg.pr.new/rolldown@3d970e8"
+  }
+}
